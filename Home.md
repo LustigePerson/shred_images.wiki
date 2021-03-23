@@ -1,1 +1,5 @@
-Welcome to the shred_images wiki!
+# Welcome to the shred_images wiki!
+
+## Part one
+
+## Part two
